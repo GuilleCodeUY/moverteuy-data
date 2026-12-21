@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "version": "20261214",
-  "sourceSha256": "0c03ec342a1c982439bf25eb1c433c8c879cf7e8c9c4bd0028ae6822bfe8cd7e",
-  "feedStartDate": 20261214,
-  "feedEndDate": 20270114,
+  "version": "20261221",
+  "sourceSha256": "d2ff01f8e9467ddd552412f9587dcf9d08e501943979f19dbb42af07e5093cc7",
+  "feedStartDate": 20261221,
+  "feedEndDate": 20270121,
   "routesSha256": "dbada2fdc202860b99c15b6dacad16adc38587ec33cbff920ef37aa65f181b15",
-  "generatedAt": "2026-12-15T07:12:11Z",
+  "generatedAt": "2026-12-21T19:39:43Z",
   "files": {
     "patterns": {
-      "path": "0c03ec342a1c9824/routing_patterns.json.gzip",
-      "sha256": "7ce4962c8510f7109d5d7aa94c511609fb1f8e543a12d2d345acec64adc84fc3",
-      "bytes": 49409,
+      "path": "d2ff01f8e9467ddd/routing_patterns.json.gzip",
+      "sha256": "e3f9a868cb28289ad7aa64711d86b0e39f16d12e0a2cad046390c4d398df36c1",
+      "bytes": 49412,
       "schemaVersion": 1
     },
     "timetable": {
-      "path": "0c03ec342a1c9824/routing_timetable.json.gzip",
-      "sha256": "a210dcd8bdf901a73ad51e4b503036422ea02a5264bf3c0d890850043eb33bbc",
-      "bytes": 286243,
+      "path": "d2ff01f8e9467ddd/routing_timetable.json.gzip",
+      "sha256": "efccae3f1adb52b3b2106bab45063111cb903b388a94aa781845db90b0bd9356",
+      "bytes": 286238,
       "schemaVersion": 1
     }
   }
